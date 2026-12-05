@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+<defs><linearGradient id="bg" x1="0" y1="1"><stop stop-color="#ecfdf5"/><stop offset="1" stop-color="#ffffff"/></linearGradient></defs>
+<rect width="900" height="720" rx="44" fill="url(#bg)"/>
+<circle cx="700" cy="120" r="150" fill="#16a34a" opacity=".10"/>
+<rect y="500" width="900" height="220" fill="#bbf7d0" opacity=".55"/>
+<path d="M0 535 Q130 500 260 535 T520 535 T780 535 T1040 535" fill="none" stroke="#fff" stroke-width="10" opacity=".8"/>
+<path d="M150 420 H710 L640 535 H235 Z" fill="#0f172a"/>
+<path d="M225 365 H595 L675 420 H175 Z" fill="#ffffff" stroke="#d1fae5" stroke-width="8"/>
+<rect x="330" y="270" width="210" height="95" rx="18" fill="#ffffff" stroke="#d1fae5" stroke-width="8"/>
+<rect x="365" y="295" width="62" height="42" rx="8" fill="#16a34a" opacity=".32"/>
+<rect x="448" y="295" width="62" height="42" rx="8" fill="#16a34a" opacity=".32"/>
+<path d="M540 365 L600 305 H628 L628 365" fill="#ffffff" stroke="#d1fae5" stroke-width="8"/>
+<path d="M260 430 H650" stroke="#16a34a" stroke-width="13" stroke-linecap="round"/>
+<text x="70" y="95" font-family="Arial" font-size="34" font-weight="700" fill="#0f172a">homendpoll Yachts</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520">
+<defs>
+<linearGradient id="bg" x1="0" y1="1"><stop stop-color="#f0fdf4"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="sea"><stop stop-color="#bbf7d0"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
+</defs>
+<rect width="760" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="620" cy="95" r="82" fill="#fde68a"/>
+<rect y="390" width="760" height="130" fill="url(#sea)" opacity=".55"/>
+<path d="M0 410 Q100 385 200 410 T400 410 T600 410 T800 410" fill="none" stroke="#ffffff" stroke-width="8" opacity=".8"/>
+<path d="M110 330 H610 L555 405 H175 Z" fill="#0f172a"/>
+<path d="M180 295 H520 L575 330 H150 Z" fill="#ffffff" stroke="#d1fae5" stroke-width="6"/>
+<rect x="270" y="225" width="190" height="70" rx="14" fill="#ffffff" stroke="#d1fae5" stroke-width="6"/>
+<rect x="300" y="240" width="55" height="35" rx="6" fill="#16a34a" opacity=".35"/>
+<rect x="370" y="240" width="55" height="35" rx="6" fill="#16a34a" opacity=".35"/>
+<path d="M460 295 L510 250 H535 L535 295" fill="#ffffff" stroke="#d1fae5" stroke-width="6"/>
+<path d="M200 335 H560" stroke="#16a34a" stroke-width="10" stroke-linecap="round"/>
+<rect x="28" y="28" width="260" height="58" rx="16" fill="#ffffff" opacity=".94"/>
+<text x="52" y="65" font-family="Arial" font-size="24" font-weight="700" fill="#0f172a">Ocean 58</text>
+</svg>

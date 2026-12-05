@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="homendpoll Yachts - luxury yacht sales, premium listings, private viewings, buyer guidance and brokerage services.">
+<title>homendpoll Yachts | Luxury Yacht Sales</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Luxury yacht sales · Brokerage · Private viewings · Buyer guidance</div>
+<header class="header"><div class="container nav">
+<button id="menuBtn" class="menu-btn">☰</button>
+<a class="brand" href="#home"><img src="assets/logo.svg" alt="homendpoll Yachts"></a>
+<nav id="navMenu"><a href="#inventory">Inventory</a><a href="#services">Services</a><a href="#process">Buying Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#contact">Request a Viewing</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div><span class="eyebrow">PREMIUM YACHT COLLECTION</span><h1>Discover a refined way to explore luxury yachts.</h1><p>homendpoll Yachts presents premium vessels, clear specifications, buyer-focused information, and private viewing inquiries in a modern white-and-green experience.</p>
+<div class="hero-actions"><a class="btn primary" href="#inventory">Browse Yachts</a><a class="btn secondary" href="#contact">Request a Viewing</a></div>
+<div class="hero-benefits"><span>Luxury listings</span><span>Buyer guidance</span><span>Private viewings</span></div></div>
+<div class="hero-media"><img src="assets/hero.svg" alt="Luxury yacht"><div class="hero-card"><span>Featured Listing</span><strong>Prestige 70</strong><em>$3.25M*</em></div></div>
+</div></section>
+
+<section class="category-strip"><div class="container"><span>Luxury Yachts</span><span>Motor Yachts</span><span>Sport Yachts</span><span>Pre-Owned</span></div></section>
+
+<section class="section" id="inventory"><div class="container">
+<div class="section-head"><div><span class="eyebrow">YACHT INVENTORY</span><h2>Explore premium vessel concepts.</h2></div><p>These yacht listings and prices are demo content. Replace them with verified vessel information before commercial use.</p></div>
+<div class="toolbar"><div class="filters">
+<button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Luxury Yacht">Luxury</button><button class="filter" data-filter="Motor Yacht">Motor</button><button class="filter" data-filter="Sport Yacht">Sport</button><button class="filter" data-filter="Pre-Owned">Pre-Owned</button>
+</div><select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A-Z</option></select></div>
+<div id="yachtGrid" class="yacht-grid"></div><div id="emptyState" class="empty-state">No matching yachts found.</div>
+</div></section>
+
+<section class="services" id="services"><div class="container"><div class="section-head centered"><div><span class="eyebrow">OUR SERVICES</span><h2>A professional yacht buying experience.</h2></div></div>
+<div class="service-grid">
+<article><span>01</span><h3>Yacht Sales</h3><p>Premium listing presentation for new, luxury, sport, and pre-owned vessels.</p></article>
+<article><span>02</span><h3>Buyer Guidance</h3><p>Structured information around vessel size, use, ownership costs, and purchase considerations.</p></article>
+<article><span>03</span><h3>Private Viewings</h3><p>Professional inquiry flow for vessel tours, availability questions, and inspection coordination.</p></article>
+<article><span>04</span><h3>Brokerage Support</h3><p>Space for listing assistance, seller representation, offers, and transaction coordination.</p></article>
+</div></div></section>
+
+<section class="promo"><div class="promo-copy"><span class="eyebrow light">HOMENDPOLL YACHTS</span><h2>Luxury marine presentation with a modern edge.</h2><p>Designed to showcase premium vessels, specifications, pricing, and buyer services in a clean white-and-green environment.</p><a href="#contact" class="btn bright">Request Information</a></div><div class="promo-art"><div class="wave w1"></div><div class="wave w2"></div><div class="boat-mark"></div></div></section>
+
+<section class="section" id="process"><div class="container"><div class="section-head centered"><div><span class="eyebrow">BUYING PROCESS</span><h2>A clear path from interest to inspection.</h2></div></div>
+<div class="process-grid">
+<article><span>01</span><h3>Explore Listings</h3><p>Review yacht type, model year, length, features, condition, and asking price.</p></article>
+<article><span>02</span><h3>Request Details</h3><p>Ask for verified specifications, maintenance information, equipment, and current location.</p></article>
+<article><span>03</span><h3>Private Viewing</h3><p>Coordinate a vessel inspection based on availability and seller requirements.</p></article>
+<article><span>04</span><h3>Due Diligence</h3><p>Independent survey, title, documentation, tax, registration, and maritime requirements should be verified before purchase.</p></article>
+</div></div></section>
+
+<section class="section faq-section" id="faq"><div class="container"><div class="section-head"><div><span class="eyebrow">FAQ</span><h2>Yacht buying questions.</h2></div></div>
+<div class="faq-list">
+<details><summary>Are these yacht listings real?</summary><p>No. The yachts, prices, years, and specifications included here are demo content for the website design.</p></details>
+<details><summary>Can I use this website on GitHub Pages?</summary><p>Yes. The package is structured as a static website with index.html at the root.</p></details>
+<details><summary>Does the website process yacht purchases?</summary><p>No. It presents listings and inquiries only. Real transactions should use appropriate legal, brokerage, payment, and documentation processes.</p></details>
+<details><summary>Can I add real yacht photography later?</summary><p>Yes. Replace the local illustrations with your own licensed vessel photos when real inventory is available.</p></details>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="container contact-grid"><div><span class="eyebrow light">PRIVATE INQUIRIES</span><h2>Request yacht information or a private viewing.</h2><p>Use this demo inquiry area for vessel questions, availability, viewings, brokerage inquiries, or general marine sales support.</p></div>
+<form id="contactForm"><input required placeholder="Name"><input type="email" required placeholder="Email"><select><option>Yacht information</option><option>Private viewing</option><option>Buyer guidance</option><option>Brokerage inquiry</option></select><textarea rows="5" placeholder="Tell us which vessel or service interests you."></textarea><button class="btn bright full" type="submit">Send Demo Inquiry</button><p class="fine">Demo form only. Connect your official secure inquiry workflow before commercial use.</p></form>
+</div></section>
+</main>
+
+<footer><div class="container footer-grid"><div><img src="assets/logo.svg" class="footer-logo"><p>Luxury yacht sales, premium listings, buyer guidance, private viewings, and brokerage-oriented services.</p></div><div><strong>Explore</strong><a href="#inventory">Inventory</a><a href="#services">Services</a><a href="#process">Buying Process</a></div><div><strong>Company</strong><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#home">Back to Top</a></div></div><div class="container footer-bottom">© 2026 homendpoll Yachts · Demo yacht website</div></footer>
+
+<div id="modal" class="modal"><div class="modal-card"><button id="modalClose">×</button><img id="modalImage" alt=""><div class="modal-copy"><span id="modalCategory" class="eyebrow"></span><h2 id="modalName"></h2><div class="modal-meta"><strong id="modalPrice"></strong><span id="modalLength"></span><span id="modalYear"></span></div><p id="modalDesc"></p><a href="#contact" id="modalContact" class="btn primary full">Request This Yacht</a></div></div></div><div id="overlay" class="overlay"></div>
+<script src="script.js"></script>
+</body></html>

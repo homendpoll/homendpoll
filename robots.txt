@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://homendpoll.github.io/sitemap.xml
